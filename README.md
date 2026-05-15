@@ -106,13 +106,14 @@ npm run build
 
 ## 接口说明
 
-- `POST /api/register`
-- `POST /api/login`
-- `GET /api/posters`
-- `GET /api/posters/:id`
-- `POST /api/posters/save`
-- `GET /api/oss/sts`（演示占位）
-- `POST /api/ai/generate-image`（演示占位）
+- `POST /api/register`：用户注册，创建新账号
+- `POST /api/login`：用户登录，返回登录态信息
+- `GET /api/posters`：获取海报列表
+- `GET /api/posters/:id`：获取指定海报详情
+- `POST /api/posters/save`：保存海报内容
+- `GET /api/oss/sts`：获取 OSS 临时凭证，用于前端直传或临时访问 OSS
+- `POST /api/ai/generate-image`：根据提示词调用 AI 生成图片，并上传到 OSS，返回可访问链接
+- `POST /api/oss/sign-url`：为已有 OSS 文件生成临时访问链接
 
 ## 备注
 
