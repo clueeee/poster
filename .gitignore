@@ -1,0 +1,38 @@
+# dependencies
+client/node_modules/
+server/bin/
+
+# build outputs
+client/dist/
+server/dist/
+server/build/
+
+# logs
+*.log
+
+# environment files
+.env
+.env.*
+client/.env
+client/.env.*
+server/.env
+server/.env.*
+
+# database / runtime files
+*.db
+*.sqlite
+*.sqlite3
+
+# editor / system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Go
+*.exe
+*.test
+*.out
+
+# miscellaneous
+coverage/
